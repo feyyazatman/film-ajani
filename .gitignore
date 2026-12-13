@@ -1,0 +1,12 @@
+.env
+.env.*
+*.log
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+build/
+dist/
+.claude/.state/
+.claude/settings.local.json
